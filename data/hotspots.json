@@ -1,7 +1,7 @@
 {
  "home": "Marina Baye, Dbayeh",
- "generated_utc_date": "2026-12-14",
- "sst_source": "MUR 1km 2026-12-14",
+ "generated_utc_date": "2026-12-15",
+ "sst_source": "MUR 1km 2026-12-15",
  "chl_source": "VIIRS weekly 2026-10-29",
  "cells_scored": 133,
  "season": "off season",
@@ -9,14 +9,35 @@
  "note": "Multi-signal bait-likelihood (SST front x chlorophyll x current edge x structure). Confidence = how many signals agree. Prediction of where to look, NOT a fish detector - confirm with diving birds on the water.",
  "hotspots": [
   {
-   "lat": 34.09,
-   "lon": 35.6,
-   "score": 0.63,
+   "lat": 34.0,
+   "lon": 35.59,
+   "score": 0.598,
    "confidence": "Moderate",
    "agree": 2,
    "signals": {
-    "sst_front": 0.25,
-    "convergence": 0.43,
+    "sst_front": 0.16,
+    "convergence": 0.4,
+    "chl_anom": 1.0,
+    "chl_front": 1.0,
+    "structure": 1.0
+   },
+   "sst_c": 20.4,
+   "chl": 1.02,
+   "current_kmh": 0.2,
+   "depth_m": 264,
+   "dist_nm": 3.9,
+   "heading": "N",
+   "why": "chl rich 1.02, shelf break"
+  },
+  {
+   "lat": 34.09,
+   "lon": 35.6,
+   "score": 0.588,
+   "confidence": "Moderate",
+   "agree": 2,
+   "signals": {
+    "sst_front": 0.2,
+    "convergence": 0.31,
     "chl_anom": 1.0,
     "chl_front": 0.98,
     "structure": 1.0
@@ -32,80 +53,38 @@
   {
    "lat": 33.94,
    "lon": 35.44,
-   "score": 0.585,
+   "score": 0.586,
    "confidence": "Moderate",
    "agree": 2,
    "signals": {
-    "sst_front": 0.25,
-    "convergence": 0.2,
+    "sst_front": 0.23,
+    "convergence": 0.24,
     "chl_anom": 1.0,
     "chl_front": 1.0,
     "structure": 1.0
    },
    "sst_c": 20.4,
    "chl": 0.28,
-   "current_kmh": 0.5,
+   "current_kmh": 0.3,
    "depth_m": 837,
    "dist_nm": 7.5,
    "heading": "W",
    "why": "chl rich 0.28, shelf break"
   },
   {
-   "lat": 33.99,
-   "lon": 35.6,
-   "score": 0.566,
-   "confidence": "Moderate",
-   "agree": 2,
-   "signals": {
-    "sst_front": 0.16,
-    "convergence": 0.25,
-    "chl_anom": 1.0,
-    "chl_front": 1.0,
-    "structure": 1.0
-   },
-   "sst_c": 20.3,
-   "chl": 1.02,
-   "current_kmh": 0.0,
-   "depth_m": 73,
-   "dist_nm": 3.3,
-   "heading": "N",
-   "why": "chl rich 1.02, shelf break"
-  },
-  {
-   "lat": 34.08,
-   "lon": 35.56,
-   "score": 0.564,
-   "confidence": "Moderate",
-   "agree": 2,
-   "signals": {
-    "sst_front": 0.23,
-    "convergence": 0.16,
-    "chl_anom": 1.0,
-    "chl_front": 0.97,
-    "structure": 1.0
-   },
-   "sst_c": 20.2,
-   "chl": 0.37,
-   "current_kmh": 0.2,
-   "depth_m": 1042,
-   "dist_nm": 8.8,
-   "heading": "N",
-   "why": "chl rich 0.37, shelf break"
-  },
-  {
    "lat": 33.97,
    "lon": 35.57,
-   "score": 0.553,
+   "score": 0.568,
    "confidence": "Moderate",
    "agree": 2,
    "signals": {
-    "sst_front": 0.18,
-    "convergence": 0.17,
+    "sst_front": 0.17,
+    "convergence": 0.24,
     "chl_anom": 1.0,
     "chl_front": 1.0,
     "structure": 1.0
    },
-   "sst_c": 20.3,
+   "sst_c": 20.4,
    "chl": 0.9,
    "current_kmh": 0.4,
    "depth_m": 38,
@@ -114,35 +93,77 @@
    "why": "chl rich 0.90, shelf break"
   },
   {
-   "lat": 33.89,
-   "lon": 35.47,
-   "score": 0.55,
-   "confidence": "Moderate",
-   "agree": 2,
-   "signals": {
-    "sst_front": 0.28,
-    "convergence": 0.05,
-    "chl_anom": 1.0,
-    "chl_front": 1.0,
-    "structure": 0.91
-   },
-   "sst_c": 20.5,
-   "chl": 0.55,
-   "current_kmh": 0.4,
-   "depth_m": 34,
-   "dist_nm": 6.6,
-   "heading": "WSW",
-   "why": "chl rich 0.55, shelf break"
-  },
-  {
-   "lat": 33.96,
-   "lon": 35.51,
-   "score": 0.549,
+   "lat": 34.08,
+   "lon": 35.56,
+   "score": 0.554,
    "confidence": "Moderate",
    "agree": 2,
    "signals": {
     "sst_front": 0.2,
-    "convergence": 0.12,
+    "convergence": 0.16,
+    "chl_anom": 1.0,
+    "chl_front": 0.97,
+    "structure": 1.0
+   },
+   "sst_c": 20.3,
+   "chl": 0.37,
+   "current_kmh": 0.2,
+   "depth_m": 1042,
+   "dist_nm": 8.8,
+   "heading": "N",
+   "why": "chl rich 0.37, shelf break"
+  },
+  {
+   "lat": 34.05,
+   "lon": 35.6,
+   "score": 0.547,
+   "confidence": "Moderate",
+   "agree": 2,
+   "signals": {
+    "sst_front": 0.17,
+    "convergence": 0.14,
+    "chl_anom": 1.0,
+    "chl_front": 1.0,
+    "structure": 1.0
+   },
+   "sst_c": 20.3,
+   "chl": 0.6,
+   "current_kmh": 0.2,
+   "depth_m": 667,
+   "dist_nm": 6.9,
+   "heading": "N",
+   "why": "chl rich 0.60, shelf break"
+  },
+  {
+   "lat": 33.85,
+   "lon": 35.44,
+   "score": 0.546,
+   "confidence": "Moderate",
+   "agree": 2,
+   "signals": {
+    "sst_front": 0.23,
+    "convergence": 0.21,
+    "chl_anom": 1.0,
+    "chl_front": 1.0,
+    "structure": 0.76
+   },
+   "sst_c": 20.6,
+   "chl": 0.3,
+   "current_kmh": 0.4,
+   "depth_m": 217,
+   "dist_nm": 9.1,
+   "heading": "SW",
+   "why": "chl rich 0.30, shelf break"
+  },
+  {
+   "lat": 33.96,
+   "lon": 35.51,
+   "score": 0.542,
+   "confidence": "Moderate",
+   "agree": 2,
+   "signals": {
+    "sst_front": 0.19,
+    "convergence": 0.1,
     "chl_anom": 1.0,
     "chl_front": 1.0,
     "structure": 1.0
@@ -154,27 +175,6 @@
    "dist_nm": 4.3,
    "heading": "WNW",
    "why": "chl rich 0.33, shelf break"
-  },
-  {
-   "lat": 34.01,
-   "lon": 35.57,
-   "score": 0.546,
-   "confidence": "Moderate",
-   "agree": 2,
-   "signals": {
-    "sst_front": 0.16,
-    "convergence": 0.16,
-    "chl_anom": 1.0,
-    "chl_front": 1.0,
-    "structure": 1.0
-   },
-   "sst_c": 20.3,
-   "chl": 0.36,
-   "current_kmh": 0.2,
-   "depth_m": 568,
-   "dist_nm": 4.6,
-   "heading": "NNW",
-   "why": "chl rich 0.36, shelf break"
   }
  ],
  "fleet": {
