@@ -2,10 +2,10 @@
 
 | Day | Verdict | Score | Peak window | Best spot | Conf |
 |---|---|--:|---|---|---|
-| Today | GO | 0.85 | 18:00-22:00 | Damour Banks 18nm SW | High |
-| Mon 12-28 | TOUGH | 0.81 | 04:00-08:00 | Batroun Drop 19nm N | Moderate |
-| Tue 12-29 | TOUGH | 0.85 | 16:00-21:00 | Damour Banks 18nm SW | Low |
-| Wed 12-30 | GO | 0.85 | 17:00-21:00 | Damour Banks 18nm SW | Moderate |
-| Thu 12-31 | GO | 0.84 | 05:00-09:00 | Beirut Canyon Edge 11nm WSW | High |
+| Today | TOUGH | 0.84 | 16:00-21:00 | Damour Banks 18nm SW | Low |
+| Wed 12-30 | GO | 0.82 | 17:00-21:00 | Beirut Canyon Edge 11nm WSW | Low |
+| Thu 12-31 | GO | 0.83 | 05:00-09:00 | Tabarja Deep 5nm NW | High |
+| Fri 01-01 | GO | 0.81 | 05:00-09:00 | Damour Banks 18nm SW | High |
+| Sat 01-02 | GO | 0.84 | 05:00-10:00 | Tabarja Deep 5nm NW | High |
 
-**Heads-up (Mon 2026-12-28):** TOUGH - peak 04:00-08:00 at Batroun Drop. Patterns: Thermal break active, Pre-frontal feed, Solunar stack at light.
+**Heads-up (Wed 2026-12-30):** GO - peak 17:00-21:00 at Beirut Canyon Edge. Patterns: Thermal break active, Solunar stack at light.
